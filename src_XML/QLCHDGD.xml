@@ -1,0 +1,632 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuanLyCuaHangDoGiaDung 
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:noNamespaceSchemaLocation="QLCHDGD.xsd">
+
+  
+  <NhanViens>
+    <NhanVien>
+      <ten>Nguyen Van Anh</ten>
+      <so_dien_thoai>0901111222</so_dien_thoai>
+      <email>nvanh@example.com</email>
+      <ma_nhan_vien>NV001</ma_nhan_vien>
+      <chuc_vu>Quan ly</chuc_vu>
+      <ngay_vao_lam>2021-01-10</ngay_vao_lam>
+      <luong_co_ban>12000000</luong_co_ban>
+      <trang_thai>Dang lam</trang_thai>
+    </NhanVien>
+
+    <NhanVien>
+      <ten>Tran Thi Binh</ten>
+      <so_dien_thoai>0902222333</so_dien_thoai>
+      <email>ttbinh@example.com</email>
+      <ma_nhan_vien>NV002</ma_nhan_vien>
+      <chuc_vu>Thu ngan</chuc_vu>
+      <ngay_vao_lam>2022-03-15</ngay_vao_lam>
+      <luong_co_ban>8000000</luong_co_ban>
+      <trang_thai>Dang lam</trang_thai>
+    </NhanVien>
+
+    <NhanVien>
+      <ten>Le Thi Cam</ten>
+      <so_dien_thoai>0903333444</so_dien_thoai>
+      <email>ltcam@example.com</email>
+      <ma_nhan_vien>NV003</ma_nhan_vien>
+      <chuc_vu>Ban hang</chuc_vu>
+      <ngay_vao_lam>2020-11-05</ngay_vao_lam>
+      <luong_co_ban>7000000</luong_co_ban>
+      <trang_thai>Tam nghi</trang_thai>
+    </NhanVien>
+
+    <NhanVien>
+      <ten>Pham Van Dung</ten>
+      <so_dien_thoai>0904444555</so_dien_thoai>
+      <email>pvdung@example.com</email>
+      <ma_nhan_vien>NV004</ma_nhan_vien>
+      <chuc_vu>Ban hang</chuc_vu>
+      <ngay_vao_lam>2022-06-20</ngay_vao_lam>
+      <luong_co_ban>7500000</luong_co_ban>
+      <trang_thai>Dang lam</trang_thai>
+    </NhanVien>
+
+    <NhanVien>
+      <ten>Hoang Thi Em</ten>
+      <so_dien_thoai>0905555666</so_dien_thoai>
+      <email>htem@example.com</email>
+      <ma_nhan_vien>NV005</ma_nhan_vien>
+      <chuc_vu>Ke toan</chuc_vu>
+      <ngay_vao_lam>2021-08-01</ngay_vao_lam>
+      <luong_co_ban>9000000</luong_co_ban>
+      <trang_thai>Dang lam</trang_thai>
+    </NhanVien>
+
+    <NhanVien>
+      <ten>Vo Van Phuc</ten>
+      <so_dien_thoai>0906666777</so_dien_thoai>
+      <email>vvphuc@example.com</email>
+      <ma_nhan_vien>NV006</ma_nhan_vien>
+      <chuc_vu>Kho</chuc_vu>
+      <ngay_vao_lam>2023-02-10</ngay_vao_lam>
+      <luong_co_ban>6500000</luong_co_ban>
+      <trang_thai>Dang lam</trang_thai>
+    </NhanVien>
+
+    <NhanVien>
+      <ten>Dang Thi Lan</ten>
+      <so_dien_thoai>0907777888</so_dien_thoai>
+      <email>dtlan@example.com</email>
+      <ma_nhan_vien>NV007</ma_nhan_vien>
+      <chuc_vu>Ban hang</chuc_vu>
+      <ngay_vao_lam>2023-05-15</ngay_vao_lam>
+      <luong_co_ban>7000000</luong_co_ban>
+      <trang_thai>Dang lam</trang_thai>
+    </NhanVien>
+
+    <NhanVien>
+      <ten>Bui Van Hai</ten>
+      <so_dien_thoai>0908888999</so_dien_thoai>
+      <email>bvhai@example.com</email>
+      <ma_nhan_vien>NV008</ma_nhan_vien>
+      <chuc_vu>Bao ve</chuc_vu>
+      <ngay_vao_lam>2022-09-01</ngay_vao_lam>
+      <luong_co_ban>6000000</luong_co_ban>
+      <trang_thai>Dang lam</trang_thai>
+    </NhanVien>
+  </NhanViens>
+
+  
+  <KhachHangs>
+    <KhachHang>
+      <ten>Le Van Duc</ten>
+      <so_dien_thoai>0911111222</so_dien_thoai>
+      <email>lvduc@example.com</email>
+      <ma_khach_hang>KH001</ma_khach_hang>
+      <dia_chi>789 Hai Ba Trung, Q3</dia_chi>
+      <ngay_dang_ky>2023-03-10</ngay_dang_ky>
+    </KhachHang>
+
+    <KhachHang>
+      <ten>Pham Thi Huong</ten>
+      <so_dien_thoai>0912222333</so_dien_thoai>
+      <email>pthuong@example.com</email>
+      <ma_khach_hang>KH002</ma_khach_hang>
+      <dia_chi>101 Tran Hung Dao, Q1</dia_chi>
+      <ngay_dang_ky>2023-04-15</ngay_dang_ky>
+    </KhachHang>
+
+    <KhachHang>
+      <ten>Nguyen Van Phong</ten>
+      <so_dien_thoai>0913333444</so_dien_thoai>
+      <email>nvphong@example.com</email>
+      <ma_khach_hang>KH003</ma_khach_hang>
+      <dia_chi>55 Nguyen Van Cu, Q5</dia_chi>
+      <ngay_dang_ky>2023-05-20</ngay_dang_ky>
+    </KhachHang>
+
+    <KhachHang>
+      <ten>Tran Van Tuan</ten>
+      <so_dien_thoai>0914444555</so_dien_thoai>
+      <email>tvtuan@example.com</email>
+      <ma_khach_hang>KH004</ma_khach_hang>
+      <dia_chi>88 Vo Van Kiet, Q1</dia_chi>
+      <ngay_dang_ky>2023-06-01</ngay_dang_ky>
+    </KhachHang>
+
+    <KhachHang>
+      <ten>Hoang Thi Mai</ten>
+      <so_dien_thoai>0915555666</so_dien_thoai>
+      <email>htmai@example.com</email>
+      <ma_khach_hang>KH005</ma_khach_hang>
+      <dia_chi>234 Le Lai, Q1</dia_chi>
+      <ngay_dang_ky>2023-07-12</ngay_dang_ky>
+    </KhachHang>
+
+    <KhachHang>
+      <ten>Vo Thi Nga</ten>
+      <so_dien_thoai>0916666777</so_dien_thoai>
+      <email>vtnga@example.com</email>
+      <ma_khach_hang>KH006</ma_khach_hang>
+      <dia_chi>45 Nguyen Thi Minh Khai, Q3</dia_chi>
+      <ngay_dang_ky>2023-08-05</ngay_dang_ky>
+    </KhachHang>
+
+    <KhachHang>
+      <ten>Dang Van Minh</ten>
+      <so_dien_thoai>0917777888</so_dien_thoai>
+      <email>dvminh@example.com</email>
+      <ma_khach_hang>KH007</ma_khach_hang>
+      <dia_chi>156 Ly Thuong Kiet, Q10</dia_chi>
+      <ngay_dang_ky>2024-01-10</ngay_dang_ky>
+    </KhachHang>
+
+    <KhachHang>
+      <ten>Bui Thi Thao</ten>
+      <so_dien_thoai>0918888999</so_dien_thoai>
+      <email>btthao@example.com</email>
+      <ma_khach_hang>KH008</ma_khach_hang>
+      <dia_chi>22 Cach Mang Thang Tam, Q3</dia_chi>
+      <ngay_dang_ky>2024-02-20</ngay_dang_ky>
+    </KhachHang>
+  </KhachHangs>
+
+ 
+  <NhaCungCaps>
+    <NhaCungCap>
+      <ten>Cong Ty TNHH Nha Bep Xanh</ten>
+      <so_dien_thoai>0921111222</so_dien_thoai>
+      <email>nhaBepXanh@example.com</email>
+      <ma_nha_cung_cap>NCC001</ma_nha_cung_cap>
+      <dia_chi>202 Vo Van Tan, Q3</dia_chi>
+      <nguoi_lien_he>Nguyen Van Thanh</nguoi_lien_he>
+    </NhaCungCap>
+
+    <NhaCungCap>
+      <ten>Cong Ty CP Noi That Viet</ten>
+      <so_dien_thoai>0922222333</so_dien_thoai>
+      <email>noithatviet@example.com</email>
+      <ma_nha_cung_cap>NCC002</ma_nha_cung_cap>
+      <dia_chi>303 Pasteur, Q1</dia_chi>
+      <nguoi_lien_he>Tran Van Phat</nguoi_lien_he>
+    </NhaCungCap>
+
+    <NhaCungCap>
+      <ten>Cong Ty TNHH Dien May Sai Gon</ten>
+      <so_dien_thoai>0923333444</so_dien_thoai>
+      <email>dienmaysaigon@example.com</email>
+      <ma_nha_cung_cap>NCC003</ma_nha_cung_cap>
+      <dia_chi>11 Nguyen Du, Q1</dia_chi>
+      <nguoi_lien_he>Le Van Khanh</nguoi_lien_he>
+    </NhaCungCap>
+
+    <NhaCungCap>
+      <ten>Cong Ty CP Gia Dung Thong Minh</ten>
+      <so_dien_thoai>0924444555</so_dien_thoai>
+      <email>giadungthongminh@example.com</email>
+      <ma_nha_cung_cap>NCC004</ma_nha_cung_cap>
+      <dia_chi>77 Nguyen Hue, Q1</dia_chi>
+      <nguoi_lien_he>Pham Thi Lan</nguoi_lien_he>
+    </NhaCungCap>
+
+    <NhaCungCap>
+      <ten>Cong Ty TNHH Do Go My Nghe</ten>
+      <so_dien_thoai>0925555666</so_dien_thoai>
+      <email>dogomynghe@example.com</email>
+      <ma_nha_cung_cap>NCC005</ma_nha_cung_cap>
+      <dia_chi>155 Cong Quynh, Q1</dia_chi>
+      <nguoi_lien_he>Hoang Van Loc</nguoi_lien_he>
+    </NhaCungCap>
+
+    <NhaCungCap>
+      <ten>Cong Ty CP Thuy Tinh Ha Noi</ten>
+      <so_dien_thoai>0926666777</so_dien_thoai>
+      <email>thuytinhhanoi@example.com</email>
+      <ma_nha_cung_cap>NCC006</ma_nha_cung_cap>
+      <dia_chi>88 Nguyen Trai, Q5</dia_chi>
+      <nguoi_lien_he>Vo Thi Xuan</nguoi_lien_he>
+    </NhaCungCap>
+
+    <NhaCungCap>
+      <ten>Cong Ty TNHH Inox Tan Phat</ten>
+      <so_dien_thoai>0927777888</so_dien_thoai>
+      <email>inoxtanphat@example.com</email>
+      <ma_nha_cung_cap>NCC007</ma_nha_cung_cap>
+      <dia_chi>200 Tran Binh Trong, Q5</dia_chi>
+      <nguoi_lien_he>Dang Van Hung</nguoi_lien_he>
+    </NhaCungCap>
+
+    <NhaCungCap>
+      <ten>Cong Ty CP Nhua Sanh Dieu</ten>
+      <so_dien_thoai>0928888999</so_dien_thoai>
+      <email>nhuasanhdieu@example.com</email>
+      <ma_nha_cung_cap>NCC008</ma_nha_cung_cap>
+      <dia_chi>66 An Duong Vuong, Q5</dia_chi>
+      <nguoi_lien_he>Bui Thi Phuong</nguoi_lien_he>
+    </NhaCungCap>
+  </NhaCungCaps>
+
+ 
+  <DanhMucs>
+    <DanhMuc>
+      <ma_danh_muc>DM001</ma_danh_muc>
+      <ten_danh_muc>Do dung nha bep</ten_danh_muc>
+      <mo_ta>San pham phuc vu nau nuong va nha bep</mo_ta>
+    </DanhMuc>
+
+    <DanhMuc>
+      <ma_danh_muc>DM002</ma_danh_muc>
+      <ten_danh_muc>Do dung phong khach</ten_danh_muc>
+      <mo_ta>San pham trang tri va su dung phong khach</mo_ta>
+    </DanhMuc>
+
+    <DanhMuc>
+      <ma_danh_muc>DM003</ma_danh_muc>
+      <ten_danh_muc>Do dung phong ngu</ten_danh_muc>
+      <mo_ta>San pham phuc vu phong ngu</mo_ta>
+    </DanhMuc>
+
+    <DanhMuc>
+      <ma_danh_muc>DM004</ma_danh_muc>
+      <ten_danh_muc>Do dung phong tam</ten_danh_muc>
+      <mo_ta>San pham ve sinh phong tam</mo_ta>
+    </DanhMuc>
+
+    <DanhMuc>
+      <ma_danh_muc>DM005</ma_danh_muc>
+      <ten_danh_muc>Dien may gia dung</ten_danh_muc>
+      <mo_ta>Cac loai dien may su dung trong gia dinh</mo_ta>
+    </DanhMuc>
+
+    <DanhMuc>
+      <ma_danh_muc>DM006</ma_danh_muc>
+      <ten_danh_muc>Do dung ban an</ten_danh_muc>
+      <mo_ta>San pham phuc vu an uong</mo_ta>
+    </DanhMuc>
+
+    <DanhMuc>
+      <ma_danh_muc>DM007</ma_danh_muc>
+      <ten_danh_muc>Do trang tri</ten_danh_muc>
+      <mo_ta>Do trang tri noi that</mo_ta>
+    </DanhMuc>
+
+    <DanhMuc>
+      <ma_danh_muc>DM008</ma_danh_muc>
+      <ten_danh_muc>Do lam vuon</ten_danh_muc>
+      <mo_ta>Dung cu va do dung lam vuon</mo_ta>
+    </DanhMuc>
+  </DanhMucs>
+
+  
+  <SanPhams>
+    <SanPham>
+      <ma_san_pham>SP001</ma_san_pham>
+      <ten_san_pham>Noi inox 3 day</ten_san_pham>
+      <mo_ta>Noi inox cao cap 3 day 1.8L</mo_ta>
+      <gia_ban>500000</gia_ban>
+      <so_luong_ton>50</so_luong_ton>
+      <don_vi_tinh>Cai</don_vi_tinh>
+      <ma_danh_muc>DM001</ma_danh_muc>
+      <ma_nha_cung_cap>NCC001</ma_nha_cung_cap>
+      <ngay_nhap>2025-09-01</ngay_nhap>
+      <trang_thai>Con hang</trang_thai>
+    </SanPham>
+
+    <SanPham>
+      <ma_san_pham>SP002</ma_san_pham>
+      <ten_san_pham>Ban tra go soi</ten_san_pham>
+      <mo_ta>Ban tra go soi tu nhien 80x50cm</mo_ta>
+      <gia_ban>2000000</gia_ban>
+      <so_luong_ton>20</so_luong_ton>
+      <don_vi_tinh>Cai</don_vi_tinh>
+      <ma_danh_muc>DM002</ma_danh_muc>
+      <ma_nha_cung_cap>NCC002</ma_nha_cung_cap>
+      <ngay_nhap>2025-09-05</ngay_nhap>
+      <trang_thai>Con hang</trang_thai>
+    </SanPham>
+
+    <SanPham>
+      <ma_san_pham>SP003</ma_san_pham>
+      <ten_san_pham>Noi com dien tu</ten_san_pham>
+      <mo_ta>Noi com dien tu 1.8L Sharp</mo_ta>
+      <gia_ban>1200000</gia_ban>
+      <so_luong_ton>30</so_luong_ton>
+      <don_vi_tinh>Cai</don_vi_tinh>
+      <ma_danh_muc>DM001</ma_danh_muc>
+      <ma_nha_cung_cap>NCC003</ma_nha_cung_cap>
+      <ngay_nhap>2025-08-20</ngay_nhap>
+      <trang_thai>Con hang</trang_thai>
+    </SanPham>
+
+    <SanPham>
+      <ma_san_pham>SP004</ma_san_pham>
+      <ten_san_pham>Quat dien lung</ten_san_pham>
+      <mo_ta>Quat dien lung 3 canh Asia 16 inch</mo_ta>
+      <gia_ban>450000</gia_ban>
+      <so_luong_ton>100</so_luong_ton>
+      <don_vi_tinh>Cai</don_vi_tinh>
+      <ma_danh_muc>DM005</ma_danh_muc>
+      <ma_nha_cung_cap>NCC003</ma_nha_cung_cap>
+      <ngay_nhap>2025-09-03</ngay_nhap>
+      <trang_thai>Con hang</trang_thai>
+    </SanPham>
+
+    <SanPham>
+      <ma_san_pham>SP005</ma_san_pham>
+      <ten_san_pham>Bo chan ga goi Everon</ten_san_pham>
+      <mo_ta>Bo chan ga goi cotton 100% size 1.8m</mo_ta>
+      <gia_ban>800000</gia_ban>
+      <so_luong_ton>45</so_luong_ton>
+      <don_vi_tinh>Bo</don_vi_tinh>
+      <ma_danh_muc>DM003</ma_danh_muc>
+      <ma_nha_cung_cap>NCC005</ma_nha_cung_cap>
+      <ngay_nhap>2025-08-15</ngay_nhap>
+      <trang_thai>Con hang</trang_thai>
+    </SanPham>
+
+    <SanPham>
+      <ma_san_pham>SP006</ma_san_pham>
+      <ten_san_pham>Bo chen dia thuy tinh</ten_san_pham>
+      <mo_ta>Bo 12 mon chen dia thuy tinh cao cap</mo_ta>
+      <gia_ban>350000</gia_ban>
+      <so_luong_ton>60</so_luong_ton>
+      <don_vi_tinh>Bo</don_vi_tinh>
+      <ma_danh_muc>DM006</ma_danh_muc>
+      <ma_nha_cung_cap>NCC006</ma_nha_cung_cap>
+      <ngay_nhap>2025-09-10</ngay_nhap>
+      <trang_thai>Con hang</trang_thai>
+    </SanPham>
+
+    <SanPham>
+      <ma_san_pham>SP007</ma_san_pham>
+      <ten_san_pham>Binh hoa su cao cap</ten_san_pham>
+      <mo_ta>Binh hoa su cao 40cm trang tri</mo_ta>
+      <gia_ban>280000</gia_ban>
+      <so_luong_ton>35</so_luong_ton>
+      <don_vi_tinh>Cai</don_vi_tinh>
+      <ma_danh_muc>DM007</ma_danh_muc>
+      <ma_nha_cung_cap>NCC008</ma_nha_cung_cap>
+      <ngay_nhap>2025-08-25</ngay_nhap>
+      <trang_thai>Con hang</trang_thai>
+    </SanPham>
+
+    <SanPham>
+      <ma_san_pham>SP008</ma_san_pham>
+      <ten_san_pham>May xay sinh to</ten_san_pham>
+      <mo_ta>May xay sinh to Philips 600W</mo_ta>
+      <gia_ban>950000</gia_ban>
+      <so_luong_ton>25</so_luong_ton>
+      <don_vi_tinh>Cai</don_vi_tinh>
+      <ma_danh_muc>DM005</ma_danh_muc>
+      <ma_nha_cung_cap>NCC004</ma_nha_cung_cap>
+      <ngay_nhap>2025-09-08</ngay_nhap>
+      <trang_thai>Con hang</trang_thai>
+    </SanPham>
+  </SanPhams>
+
+ 
+  <HoaDons>
+    <HoaDon>
+      <ma_hoa_don>HD001</ma_hoa_don>
+      <ma_khach_hang>KH001</ma_khach_hang>
+      <ma_nhan_vien>NV001</ma_nhan_vien>
+      <ngay_lap>2025-09-27T09:30:00</ngay_lap>
+      <tong_tien>500000</tong_tien>
+      <phuong_thuc_thanh_toan>Tien mat</phuong_thuc_thanh_toan>
+      <trang_thai>Da thanh toan</trang_thai>
+      <ghi_chu>Giao hang ngay</ghi_chu>
+    </HoaDon>
+
+    <HoaDon>
+      <ma_hoa_don>HD002</ma_hoa_don>
+      <ma_khach_hang>KH002</ma_khach_hang>
+      <ma_nhan_vien>NV002</ma_nhan_vien>
+      <ngay_lap>2025-09-28T10:30:00</ngay_lap>
+      <tong_tien>2000000</tong_tien>
+      <phuong_thuc_thanh_toan>Chuyen khoan</phuong_thuc_thanh_toan>
+      <trang_thai>Da thanh toan</trang_thai>
+      <ghi_chu>Khach hang yeu cau giao som</ghi_chu>
+    </HoaDon>
+
+    <HoaDon>
+      <ma_hoa_don>HD003</ma_hoa_don>
+      <ma_khach_hang>KH003</ma_khach_hang>
+      <ma_nhan_vien>NV004</ma_nhan_vien>
+      <ngay_lap>2025-09-28T14:15:00</ngay_lap>
+      <tong_tien>1650000</tong_tien>
+      <phuong_thuc_thanh_toan>The tin dung</phuong_thuc_thanh_toan>
+      <trang_thai>Da thanh toan</trang_thai>
+      <ghi_chu>Mua nhieu san pham</ghi_chu>
+    </HoaDon>
+
+    <HoaDon>
+      <ma_hoa_don>HD004</ma_hoa_don>
+      <ma_khach_hang>KH004</ma_khach_hang>
+      <ma_nhan_vien>NV007</ma_nhan_vien>
+      <ngay_lap>2025-09-29T08:45:00</ngay_lap>
+      <tong_tien>800000</tong_tien>
+      <phuong_thuc_thanh_toan>Tien mat</phuong_thuc_thanh_toan>
+      <trang_thai>Da thanh toan</trang_thai>
+      <ghi_chu>Khach hang quen</ghi_chu>
+    </HoaDon>
+
+    <HoaDon>
+      <ma_hoa_don>HD005</ma_hoa_don>
+      <ma_khach_hang>KH005</ma_khach_hang>
+      <ma_nhan_vien>NV004</ma_nhan_vien>
+      <ngay_lap>2025-09-29T11:20:00</ngay_lap>
+      <tong_tien>1730000</tong_tien>
+      <phuong_thuc_thanh_toan>Chuyen khoan</phuong_thuc_thanh_toan>
+      <trang_thai>Cho xac nhan</trang_thai>
+      <ghi_chu>Can xac nhan giao hang</ghi_chu>
+    </HoaDon>
+
+    <HoaDon>
+      <ma_hoa_don>HD006</ma_hoa_don>
+      <ma_khach_hang>KH006</ma_khach_hang>
+      <ma_nhan_vien>NV002</ma_nhan_vien>
+      <ngay_lap>2025-09-30T13:50:00</ngay_lap>
+      <tong_tien>630000</tong_tien>
+      <phuong_thuc_thanh_toan>Tien mat</phuong_thuc_thanh_toan>
+      <trang_thai>Da thanh toan</trang_thai>
+      <ghi_chu>Mua qua tang</ghi_chu>
+    </HoaDon>
+
+    <HoaDon>
+      <ma_hoa_don>HD007</ma_hoa_don>
+      <ma_khach_hang>KH007</ma_khach_hang>
+      <ma_nhan_vien>NV007</ma_nhan_vien>
+      <ngay_lap>2025-09-30T16:00:00</ngay_lap>
+      <tong_tien>2500000</tong_tien>
+      <phuong_thuc_thanh_toan>The tin dung</phuong_thuc_thanh_toan>
+      <trang_thai>Da thanh toan</trang_thai>
+      <ghi_chu>Mua hang so luong lon</ghi_chu>
+    </HoaDon>
+
+    <HoaDon>
+      <ma_hoa_don>HD008</ma_hoa_don>
+      <ma_khach_hang>KH008</ma_khach_hang>
+      <ma_nhan_vien>NV004</ma_nhan_vien>
+      <ngay_lap>2025-10-01T09:10:00</ngay_lap>
+      <tong_tien>950000</tong_tien>
+      <phuong_thuc_thanh_toan>Chuyen khoan</phuong_thuc_thanh_toan>
+      <trang_thai>Cho xac nhan</trang_thai>
+      <ghi_chu>Khach hang moi</ghi_chu>
+    </HoaDon>
+  </HoaDons>
+
+ 
+  <ChiTietHoaDons>
+  
+    <ChiTietHoaDon>
+      <ma_chi_tiet_hoa_don>CTHD001</ma_chi_tiet_hoa_don>
+      <ma_hoa_don>HD001</ma_hoa_don>
+      <ma_san_pham>SP001</ma_san_pham>
+      <so_luong>1</so_luong>
+      <don_gia>500000</don_gia>
+      <thanh_tien>500000</thanh_tien>
+    </ChiTietHoaDon>
+
+  
+    <ChiTietHoaDon>
+      <ma_chi_tiet_hoa_don>CTHD002</ma_chi_tiet_hoa_don>
+      <ma_hoa_don>HD002</ma_hoa_don>
+      <ma_san_pham>SP002</ma_san_pham>
+      <so_luong>1</so_luong>
+      <don_gia>2000000</don_gia>
+      <thanh_tien>2000000</thanh_tien>
+    </ChiTietHoaDon>
+
+    
+    <ChiTietHoaDon>
+      <ma_chi_tiet_hoa_don>CTHD003</ma_chi_tiet_hoa_don>
+      <ma_hoa_don>HD003</ma_hoa_don>
+      <ma_san_pham>SP003</ma_san_pham>
+      <so_luong>1</so_luong>
+      <don_gia>1200000</don_gia>
+      <thanh_tien>1200000</thanh_tien>
+    </ChiTietHoaDon>
+
+    <ChiTietHoaDon>
+      <ma_chi_tiet_hoa_don>CTHD004</ma_chi_tiet_hoa_don>
+      <ma_hoa_don>HD003</ma_hoa_don>
+      <ma_san_pham>SP006</ma_san_pham>
+      <so_luong>1</so_luong>
+      <don_gia>350000</don_gia>
+      <thanh_tien>350000</thanh_tien>
+    </ChiTietHoaDon>
+
+    <ChiTietHoaDon>
+      <ma_chi_tiet_hoa_don>CTHD005</ma_chi_tiet_hoa_don>
+      <ma_hoa_don>HD003</ma_hoa_don>
+      <ma_san_pham>SP004</ma_san_pham>
+      <so_luong>1</so_luong>
+      <don_gia>450000</don_gia>
+      <thanh_tien>450000</thanh_tien>
+    </ChiTietHoaDon>
+
+    
+    <ChiTietHoaDon>
+      <ma_chi_tiet_hoa_don>CTHD006</ma_chi_tiet_hoa_don>
+      <ma_hoa_don>HD004</ma_hoa_don>
+      <ma_san_pham>SP005</ma_san_pham>
+      <so_luong>1</so_luong>
+      <don_gia>800000</don_gia>
+      <thanh_tien>800000</thanh_tien>
+    </ChiTietHoaDon>
+
+    
+    <ChiTietHoaDon>
+      <ma_chi_tiet_hoa_don>CTHD007</ma_chi_tiet_hoa_don>
+      <ma_hoa_don>HD005</ma_hoa_don>
+      <ma_san_pham>SP008</ma_san_pham>
+      <so_luong>1</so_luong>
+      <don_gia>950000</don_gia>
+      <thanh_tien>950000</thanh_tien>
+    </ChiTietHoaDon>
+
+    <ChiTietHoaDon>
+      <ma_chi_tiet_hoa_don>CTHD008</ma_chi_tiet_hoa_don>
+      <ma_hoa_don>HD005</ma_hoa_don>
+      <ma_san_pham>SP006</ma_san_pham>
+      <so_luong>2</so_luong>
+      <don_gia>350000</don_gia>
+      <thanh_tien>700000</thanh_tien>
+    </ChiTietHoaDon>
+
+    <ChiTietHoaDon>
+      <ma_chi_tiet_hoa_don>CTHD009</ma_chi_tiet_hoa_don>
+      <ma_hoa_don>HD005</ma_hoa_don>
+      <ma_san_pham>SP007</ma_san_pham>
+      <so_luong>1</so_luong>
+      <don_gia>280000</don_gia>
+      <thanh_tien>280000</thanh_tien>
+    </ChiTietHoaDon>
+
+   
+    <ChiTietHoaDon>
+      <ma_chi_tiet_hoa_don>CTHD010</ma_chi_tiet_hoa_don>
+      <ma_hoa_don>HD006</ma_hoa_don>
+      <ma_san_pham>SP007</ma_san_pham>
+      <so_luong>1</so_luong>
+      <don_gia>280000</don_gia>
+      <thanh_tien>280000</thanh_tien>
+    </ChiTietHoaDon>
+
+    <ChiTietHoaDon>
+      <ma_chi_tiet_hoa_don>CTHD011</ma_chi_tiet_hoa_don>
+      <ma_hoa_don>HD006</ma_hoa_don>
+      <ma_san_pham>SP006</ma_san_pham>
+      <so_luong>1</so_luong>
+      <don_gia>350000</don_gia>
+      <thanh_tien>350000</thanh_tien>
+    </ChiTietHoaDon>
+
+    <ChiTietHoaDon>
+      <ma_chi_tiet_hoa_don>CTHD012</ma_chi_tiet_hoa_don>
+      <ma_hoa_don>HD007</ma_hoa_don>
+      <ma_san_pham>SP002</ma_san_pham>
+      <so_luong>1</so_luong>
+      <don_gia>2000000</don_gia>
+      <thanh_tien>2000000</thanh_tien>
+    </ChiTietHoaDon>
+
+    <ChiTietHoaDon>
+      <ma_chi_tiet_hoa_don>CTHD013</ma_chi_tiet_hoa_don>
+      <ma_hoa_don>HD007</ma_hoa_don>
+      <ma_san_pham>SP001</ma_san_pham>
+      <so_luong>1</so_luong>
+      <don_gia>500000</don_gia>
+      <thanh_tien>500000</thanh_tien>
+    </ChiTietHoaDon>
+
+
+    <ChiTietHoaDon>
+      <ma_chi_tiet_hoa_don>CTHD014</ma_chi_tiet_hoa_don>
+      <ma_hoa_don>HD008</ma_hoa_don>
+      <ma_san_pham>SP008</ma_san_pham>
+      <so_luong>1</so_luong>
+      <don_gia>950000</don_gia>
+      <thanh_tien>950000</thanh_tien>
+    </ChiTietHoaDon>
+  </ChiTietHoaDons>
+
+</QuanLyCuaHangDoGiaDung>

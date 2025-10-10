@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="unqualified">
+
+  
+  <xs:complexType name="ThongTinLienHe">
+    <xs:sequence>
+      <xs:element name="ten" type="xs:string"/>
+      <xs:element name="so_dien_thoai" type="xs:string"/>
+      <xs:element name="email" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  
+  <xs:element name="QuanLyCuaHangDoGiaDung">
+    <xs:complexType>
+      <xs:sequence>
+      
+      
+        <xs:element name="NhanViens">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="NhanVien" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:complexContent>
+                    <xs:extension base="ThongTinLienHe">
+                      <xs:sequence>
+                        <xs:element name="ma_nhan_vien" type="xs:string"/>
+                        <xs:element name="chuc_vu" type="xs:string"/>
+                        <xs:element name="ngay_vao_lam" type="xs:date"/>
+                        <xs:element name="luong_co_ban" type="xs:decimal"/>
+                        <xs:element name="trang_thai" type="xs:string"/>
+                      </xs:sequence>
+                    </xs:extension>
+                  </xs:complexContent>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+       
+        <xs:element name="KhachHangs">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="KhachHang" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:complexContent>
+                    <xs:extension base="ThongTinLienHe">
+                      <xs:sequence>
+                        <xs:element name="ma_khach_hang" type="xs:string"/>
+                        <xs:element name="dia_chi" type="xs:string"/>
+                        <xs:element name="ngay_dang_ky" type="xs:date"/>
+                      </xs:sequence>
+                    </xs:extension>
+                  </xs:complexContent>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+       
+        <xs:element name="NhaCungCaps">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="NhaCungCap" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:complexContent>
+                    <xs:extension base="ThongTinLienHe">
+                      <xs:sequence>
+                        <xs:element name="ma_nha_cung_cap" type="xs:string"/>
+                        <xs:element name="dia_chi" type="xs:string"/>
+                        <xs:element name="nguoi_lien_he" type="xs:string"/>
+                      </xs:sequence>
+                    </xs:extension>
+                  </xs:complexContent>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        
+        <xs:element name="DanhMucs">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DanhMuc" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="ma_danh_muc" type="xs:string"/>
+                    <xs:element name="ten_danh_muc" type="xs:string"/>
+                    <xs:element name="mo_ta" type="xs:string"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        
+        <xs:element name="SanPhams">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="SanPham" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="ma_san_pham" type="xs:string"/>
+                    <xs:element name="ten_san_pham" type="xs:string"/>
+                    <xs:element name="mo_ta" type="xs:string"/>
+                    <xs:element name="gia_ban" type="xs:decimal"/>
+                    <xs:element name="so_luong_ton" type="xs:integer"/>
+                    <xs:element name="don_vi_tinh" type="xs:string"/>
+                    <xs:element name="ma_danh_muc" type="xs:string"/>
+                    <xs:element name="ma_nha_cung_cap" type="xs:string"/>
+                    <xs:element name="ngay_nhap" type="xs:date"/>
+                    <xs:element name="trang_thai" type="xs:string"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        
+        <xs:element name="HoaDons">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="HoaDon" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="ma_hoa_don" type="xs:string"/>
+                    <xs:element name="ma_khach_hang" type="xs:string"/>
+                    <xs:element name="ma_nhan_vien" type="xs:string"/>
+                    <xs:element name="ngay_lap" type="xs:dateTime"/>
+                    <xs:element name="tong_tien" type="xs:decimal"/>
+                    <xs:element name="phuong_thuc_thanh_toan" type="xs:string"/>
+                    <xs:element name="trang_thai" type="xs:string"/>
+                    <xs:element name="ghi_chu" type="xs:string" minOccurs="0"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+      
+        <xs:element name="ChiTietHoaDons">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ChiTietHoaDon" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="ma_chi_tiet_hoa_don" type="xs:string"/>
+                    <xs:element name="ma_hoa_don" type="xs:string"/>
+                    <xs:element name="ma_san_pham" type="xs:string"/>
+                    <xs:element name="so_luong" type="xs:integer"/>
+                    <xs:element name="don_gia" type="xs:decimal"/>
+                    <xs:element name="thanh_tien" type="xs:decimal"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+      </xs:sequence>
+    </xs:complexType>
+
+    
+    <xs:key name="KeyNhanVien">
+      <xs:selector xpath="NhanViens/NhanVien"/>
+      <xs:field xpath="ma_nhan_vien"/>
+    </xs:key>
+
+    <xs:key name="KeyKhachHang">
+      <xs:selector xpath="KhachHangs/KhachHang"/>
+      <xs:field xpath="ma_khach_hang"/>
+    </xs:key>
+
+    <xs:key name="KeyNhaCungCap">
+      <xs:selector xpath="NhaCungCaps/NhaCungCap"/>
+      <xs:field xpath="ma_nha_cung_cap"/>
+    </xs:key>
+
+    <xs:key name="KeyDanhMuc">
+      <xs:selector xpath="DanhMucs/DanhMuc"/>
+      <xs:field xpath="ma_danh_muc"/>
+    </xs:key>
+
+    <xs:key name="KeySanPham">
+      <xs:selector xpath="SanPhams/SanPham"/>
+      <xs:field xpath="ma_san_pham"/>
+    </xs:key>
+
+    <xs:key name="KeyHoaDon">
+      <xs:selector xpath="HoaDons/HoaDon"/>
+      <xs:field xpath="ma_hoa_don"/>
+    </xs:key>
+
+    <xs:key name="KeyChiTietHoaDon">
+      <xs:selector xpath="ChiTietHoaDons/ChiTietHoaDon"/>
+      <xs:field xpath="ma_chi_tiet_hoa_don"/>
+    </xs:key>
+
+    
+    <xs:keyref name="FK_SanPham_DanhMuc" refer="KeyDanhMuc">
+      <xs:selector xpath="SanPhams/SanPham"/>
+      <xs:field xpath="ma_danh_muc"/>
+    </xs:keyref>
+
+    <xs:keyref name="FK_SanPham_NhaCungCap" refer="KeyNhaCungCap">
+      <xs:selector xpath="SanPhams/SanPham"/>
+      <xs:field xpath="ma_nha_cung_cap"/>
+    </xs:keyref>
+
+    <xs:keyref name="FK_HoaDon_KhachHang" refer="KeyKhachHang">
+      <xs:selector xpath="HoaDons/HoaDon"/>
+      <xs:field xpath="ma_khach_hang"/>
+    </xs:keyref>
+
+    <xs:keyref name="FK_HoaDon_NhanVien" refer="KeyNhanVien">
+      <xs:selector xpath="HoaDons/HoaDon"/>
+      <xs:field xpath="ma_nhan_vien"/>
+    </xs:keyref>
+
+    <xs:keyref name="FK_CTHoaDon_HoaDon" refer="KeyHoaDon">
+      <xs:selector xpath="ChiTietHoaDons/ChiTietHoaDon"/>
+      <xs:field xpath="ma_hoa_don"/>
+    </xs:keyref>
+
+    <xs:keyref name="FK_CTHoaDon_SanPham" refer="KeySanPham">
+      <xs:selector xpath="ChiTietHoaDons/ChiTietHoaDon"/>
+      <xs:field xpath="ma_san_pham"/>
+    </xs:keyref>
+
+  </xs:element>
+</xs:schema>
