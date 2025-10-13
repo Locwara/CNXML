@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!ELEMENT QuanLyCuaHangDoGiaDung (NhanViens, KhachHangs, NhaCungCaps, DanhMucs, SanPhams, HoaDons, ChiTietHoaDons)>
+
+<!ELEMENT NhanViens (NhanVien+)>
+<!ELEMENT NhanVien (ten, so_dien_thoai, email, chuc_vu, ngay_vao_lam, luong_co_ban, trang_thai)>
+<!ATTLIST NhanVien ma_nhan_vien ID #REQUIRED>
+
+<!ELEMENT ten (#PCDATA)>
+<!ELEMENT so_dien_thoai (#PCDATA)>
+<!ELEMENT email (#PCDATA)>
+<!ELEMENT chuc_vu (#PCDATA)>
+<!ELEMENT ngay_vao_lam (#PCDATA)>
+<!ELEMENT luong_co_ban (#PCDATA)>
+<!ELEMENT trang_thai (#PCDATA)>
+
+
+<!ELEMENT KhachHangs (KhachHang+)>
+<!ELEMENT KhachHang (ten, so_dien_thoai, email, dia_chi, ngay_dang_ky)>
+<!ATTLIST KhachHang ma_khach_hang ID #REQUIRED>
+
+<!ELEMENT dia_chi (#PCDATA)>
+<!ELEMENT ngay_dang_ky (#PCDATA)>
+
+
+<!ELEMENT NhaCungCaps (NhaCungCap+)>
+<!ELEMENT NhaCungCap (ten, so_dien_thoai, email, dia_chi, nguoi_lien_he)>
+<!ATTLIST NhaCungCap ma_nha_cung_cap ID #REQUIRED>
+
+<!ELEMENT nguoi_lien_he (#PCDATA)>
+
+
+<!ELEMENT DanhMucs (DanhMuc+)>
+<!ELEMENT DanhMuc (ten_danh_muc, mo_ta)>
+<!ATTLIST DanhMuc ma_danh_muc ID #REQUIRED>
+
+<!ELEMENT ten_danh_muc (#PCDATA)>
+<!ELEMENT mo_ta (#PCDATA)>
+
+
+<!ELEMENT SanPhams (SanPham+)>
+<!ELEMENT SanPham (ten_san_pham, mo_ta, gia_ban, so_luong_ton, don_vi_tinh, ngay_nhap, trang_thai)>
+<!ATTLIST SanPham 
+    ma_san_pham ID #REQUIRED
+    ma_danh_muc IDREF #REQUIRED
+    ma_nha_cung_cap IDREF #REQUIRED>
+
+<!ELEMENT ten_san_pham (#PCDATA)>
+<!ELEMENT gia_ban (#PCDATA)>
+<!ELEMENT so_luong_ton (#PCDATA)>
+<!ELEMENT don_vi_tinh (#PCDATA)>
+<!ELEMENT ngay_nhap (#PCDATA)>
+
+<!ELEMENT HoaDons (HoaDon+)>
+<!ELEMENT HoaDon (ngay_lap, tong_tien, phuong_thuc_thanh_toan, trang_thai, ghi_chu)>
+<!ATTLIST HoaDon 
+    ma_hoa_don ID #REQUIRED
+    ma_khach_hang IDREF #REQUIRED
+    ma_nhan_vien IDREF #REQUIRED>
+
+<!ELEMENT ngay_lap (#PCDATA)>
+<!ELEMENT tong_tien (#PCDATA)>
+<!ELEMENT phuong_thuc_thanh_toan (#PCDATA)>
+<!ELEMENT ghi_chu (#PCDATA)>
+
+<!ELEMENT ChiTietHoaDons (ChiTietHoaDon+)>
+<!ELEMENT ChiTietHoaDon (so_luong, don_gia, thanh_tien)>
+<!ATTLIST ChiTietHoaDon 
+    ma_chi_tiet_hoa_don ID #REQUIRED
+    ma_hoa_don IDREF #REQUIRED
+    ma_san_pham IDREF #REQUIRED>
+
+<!ELEMENT so_luong (#PCDATA)>
+<!ELEMENT don_gia (#PCDATA)>
+<!ELEMENT thanh_tien (#PCDATA)>
